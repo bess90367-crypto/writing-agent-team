@@ -156,3 +156,14 @@ When asking faculty/staff who manage specialty spaces (for example, eye-tracking
 - if multiple nearby events need the same rooms and the recipients/purpose are the same, combine them in one email and separate the requested time windows clearly;
 - phrase the request around whether the rooms can be opened/borrowed during those specific windows, rather than implying the rooms are occupied for the whole event;
 - keep any usage requirements or precautions as a short closing request.
+
+## 20. Confirming delivery method for internship supervisor appointment letters
+
+When an external internship site has previously preferred receiving supervisor appointment letters by direct mail instead of handling an official university document:
+
+- briefly reference the prior practice only as context;
+- ask whether the site wants to follow the same method this year or receive the letters through formal university correspondence;
+- keep the choice neutral and avoid implying that either method is administratively preferable;
+- do not re-explain the full internship arrangement or past correspondence unless needed;
+- once the site confirms the method, proceed according to that choice and only ask for mailing/address details if they are actually needed.
+
