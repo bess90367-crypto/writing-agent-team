@@ -47,3 +47,6 @@ It does **not** mean deleting the reason, deadline, or necessary administrative 
 Prefer everyday accurate wording over inflated administrative synonyms. Example: when a phone call simply was not answered, say `沒有接通` rather than unnecessarily formal alternatives.
 
 When coordinating externally, avoid wording that sounds like forcing the other party to `配合`, `讓出`, or `讓給` something when a neutral coordination phrase is available.
+
+- In external-facing email, avoid using internal shorthand such as `系辦` unless the relationship is already very familiar and the wording clearly fits. Prefer `本系`, `本系辦公室`, or the full department name when referring to the department as the sender/administrative unit.
+
