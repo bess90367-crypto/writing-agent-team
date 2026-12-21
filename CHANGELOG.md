@@ -3,6 +3,8 @@
 ## Unreleased
 
 ### Maintenance
+- Corrected the alumni four-email regression's category ordering to match the user's actual four groups (threshold donors absent onsite; threshold donors checked in; VIP guests; Accupass 「純支持」 supporters), and added a focused delayed-distribution case: explain the two-month gap briefly through recent batch gift processing without inventing a cause, and do not mislabel soy sauce as a keepsake. (2026-12-17)
+- Added a narrowly scoped LINE regression and agent rule: preserve order and separate message blocks when the user explicitly marks blank lines as separate sends; do not infer that all paragraph breaks are message boundaries. No global routing change. (reviewed 2026-12-14)
 - Added one focused regression for repeated external-partner honorarium payee onboarding requests (2026-11-19 and 11-20): preserve both required bank documents, relay responsibility, and conditional transfer fees without inventing amounts or universalizing bank-specific rules. No global knowledge or routing change.
 - Added a targeted faculty LINE reminder regression for expiring internship-visit expense funding: distinguish the response deadline from the spending forecast horizon, request both planned and unused amounts, and avoid overstating reallocation consequences or assuming the full budget is unspent.
 - Added a focused regression for a final applicant reply after an equipment test is declined: when the earlier explanation has already been sent, acknowledge briefly and only remind the applicant to keep their phone reachable on interview day, without reopening settled scheduling or inventing a call commitment.
