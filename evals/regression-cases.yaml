@@ -494,3 +494,15 @@ cases:
       - "announce cancellation or confirmed continuation before the partner replies"
       - "repeat the full itinerary or blame the withdrawing students"
 
+
+  - id: line-multiple-messages-preserve-explicit-boundaries
+    scenario: line_group_message
+    prompt: "使用者提供一段LINE群組通知草稿，明確說明空行代表分開傳送的兩則訊息，並要求潤飾。請保留兩則訊息的原順序與分界，只在各則內調整語句。"
+    must:
+      - "return two separately identifiable message blocks in the original order"
+      - "edit wording within each block without merging the messages"
+      - "preserve the distinct purpose and necessary context of each message"
+    must_not:
+      - "combine both blocks into one continuous message"
+      - "reorder information merely to improve narrative flow"
+      - "assume every blank line in every draft means a separate message unless the user indicates that"
